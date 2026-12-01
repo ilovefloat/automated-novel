@@ -448,5 +448,11 @@
     "title": "75화",
     "date": "2026-12-01",
     "path": "episodes/075.md"
+  },
+  {
+    "episode": 76,
+    "title": "76화",
+    "date": "2026-12-02",
+    "path": "episodes/076.md"
   }
 ]
