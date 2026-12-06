@@ -478,5 +478,11 @@
     "title": "80화",
     "date": "2026-12-06",
     "path": "episodes/080.md"
+  },
+  {
+    "episode": 81,
+    "title": "81화",
+    "date": "2026-12-07",
+    "path": "episodes/081.md"
   }
 ]
