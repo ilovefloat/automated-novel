@@ -532,5 +532,11 @@
     "title": "89화",
     "date": "2026-12-15",
     "path": "episodes/089.md"
+  },
+  {
+    "episode": 90,
+    "title": "90화",
+    "date": "2026-12-16",
+    "path": "episodes/090.md"
   }
 ]
