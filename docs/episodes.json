@@ -622,5 +622,11 @@
     "title": "104화",
     "date": "2026-12-30",
     "path": "episodes/104.md"
+  },
+  {
+    "episode": 105,
+    "title": "105화",
+    "date": "2026-12-31",
+    "path": "episodes/105.md"
   }
 ]
