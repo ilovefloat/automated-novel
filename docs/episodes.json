@@ -634,5 +634,11 @@
     "title": "106화",
     "date": "2027-01-01",
     "path": "episodes/106.md"
+  },
+  {
+    "episode": 107,
+    "title": "107화",
+    "date": "2027-01-02",
+    "path": "episodes/107.md"
   }
 ]
